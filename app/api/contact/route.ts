@@ -46,7 +46,7 @@ export async function POST(request: NextRequest) {
       to: process.env.YOUR_EMAIL || 'hello@sveinssons.com',
       subject: `New Contact Form Submission from ${name}`,
       text: emailContent,
-      replyTo: email,
+      reply_to: email,
     })
 
     if (error) {
